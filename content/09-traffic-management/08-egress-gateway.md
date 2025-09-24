@@ -75,7 +75,7 @@ You should get the connection established:
 Connected to 10.59.118.59
 ```
 
-6. to restrict traffic to external world, we will enable outbound traffic registration using by setting  `global.outboundTrafficPolicymode` to `REGISTRY_ONLY`:
+6. to restrict traffic to external world, we will enable outbound traffic registration by using setting  `global.outboundTrafficPolicymode` to `REGISTRY_ONLY`:
 
 ```
 helm upgrade --set global.outboundTrafficPolicymode=REGISTRY_ONLY  istio  $WORKSHOP_HOME/istio-$ISTIO_VERSION/install/kubernetes/helm/istio
